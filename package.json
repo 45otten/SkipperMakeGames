@@ -1,0 +1,27 @@
+{
+  "name": "abdul-ahad-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "npm run build && node dev-server.mjs",
+    "test": "node --test tests/contact.test.js",
+    "check:ui": "npm run build && node tests/check-ui.mjs",
+    "deploy:worker": "wrangler deploy --config worker/wrangler.jsonc"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/cli": "^4.1.0",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.1.0",
+    "wrangler": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ahad-portfolio-contact",
+  "main": "index.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGIN": "https://45otten.github.io",
+    "TURNSTILE_HOSTNAME": "45otten.github.io",
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "RATE_LIMITER",
+        "class_name": "RateLimiter",
+      },
+    ],
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["RateLimiter"],
+    },
+  ],
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Kung Fu GYM: Fighting Games",
+    "description": "3D kung fu fighting game blending boxing and martial arts combat. Built with Unity and UFE for Android on Google Play.",
+    "tags": ["Unity", "UFE", "Android", "Fighting", "3D"],
+    "number": "01",
+    "genre": "Fighting",
+    "motif": "combat"
+  },
+  {
+    "title": "Super Hero Fighting",
+    "description": "Superhero karate fighting experience with dynamic combat, roster of fighters, and arcade-style battles for mobile.",
+    "tags": ["Unity", "UFE", "Android", "Fighting", "3D"],
+    "number": "02",
+    "genre": "Fighting",
+    "motif": "combat"
+  },
+  {
+    "title": "Dino Hunting",
+    "description": "Wild dinosaur hunting simulator with sniper shooting mechanics, immersive 3D environments, and precision target gameplay.",
+    "tags": ["Unity", "Android", "Hunting", "3D"],
+    "number": "03",
+    "genre": "Hunting",
+    "motif": "scope"
+  },
+  {
+    "title": "Eat & Dodge",
+    "description": "Fast-paced hyper-casual survival — collect food, dodge blades, and survive increasingly challenging stages.",
+    "tags": ["Unity", "Hyper Casual", "2D", "Android"],
+    "number": "04",
+    "genre": "Survival",
+    "motif": "orbit"
+  },
+  {
+    "title": "Ocean Swap",
+    "description": "Colorful 2D match-3 puzzle game with ocean-themed levels, swap mechanics, and mobile-friendly session play.",
+    "tags": ["Unity", "Match-3", "2D", "Android"],
+    "number": "05",
+    "genre": "Match-3 Puzzle",
+    "motif": "tiles"
+  },
+  {
+    "title": "Fun Card Flip",
+    "description": "2D card flip game with engaging memory-style gameplay, polished visuals, and casual mobile-friendly design.",
+    "tags": ["Unity", "Card Game", "2D", "Android"],
+    "number": "06",
+    "genre": "Memory",
+    "motif": "tiles"
+  },
+  {
+    "title": "Sniper Gun Game",
+    "description": "Realistic 3D sniper FPS with assassin missions, weapon variety, and action-packed shooting sequences on Android.",
+    "tags": ["Unity", "Android", "Action", "3D"],
+    "number": "07",
+    "genre": "FPS / Shooter",
+    "motif": "scope"
+  },
+  {
+    "title": "Monster Truck",
+    "description": "3D offroad monster truck racing on muddy, snow, and desert tracks. Realistic physics, multiple 4x4 trucks, and thrilling hill-climb stunt gameplay by Game Dice.",
+    "tags": ["Unity", "Racing", "3D", "Android"],
+    "number": "08",
+    "genre": "Racing",
+    "motif": "track"
+  },
+  {
+    "title": "ArrowDom Puzzle",
+    "description": "2D hyper-casual arrow puzzle — clear paths, escape the dome, and solve increasingly tricky levels with simple one-touch controls.",
+    "tags": ["Unity", "2D", "Android", "Hyper Casual"],
+    "number": "09",
+    "genre": "Puzzle",
+    "motif": "arrows"
+  },
+  {
+    "title": "Off Road 4x4 Driving Simulator",
+    "description": "3D off-road pickup truck simulator with rugged terrain, realistic driving physics, and challenging outdoor tracks by Game Dice.",
+    "tags": ["Unity", "3D", "Android", "Simulator"],
+    "number": "10",
+    "genre": "Driving Simulation",
+    "motif": "track"
+  },
+  {
+    "title": "Coach Simulator",
+    "description": "3D coach bus driving simulator — navigate roads, master bus controls, and enjoy realistic vehicle handling on Android.",
+    "tags": ["Unity", "3D", "Android", "Simulator"],
+    "number": "11",
+    "genre": "Bus Simulation",
+    "motif": "track"
+  }
+]

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Abdul Ahad — Unity game developer. Android games, WebGL experiences, and tools for better gameplay workflows."
+    />
+    <meta name="theme-color" content="#100d12" />
+    <title>Abdul Ahad — Games, made to play.</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="./assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a
+    ><canvas id="cursor-trail" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <nav
+        class="shell flex items-center justify-between gap-6"
+        aria-label="Main navigation"
+      >
+        <a class="wordmark" href="#home" aria-label="Abdul Ahad home"
+          >AA<span>✳</span></a
+        ><span class="nav-caption">INDEPENDENT MIND.<br />PLAYABLE IDEAS.</span
+        ><button
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          Menu <span aria-hidden="true">+</span>
+        </button>
+        <div id="nav-links" class="nav-links">
+          <a href="#projects">Selected work <span>01</span></a
+          ><a href="#about">About <span>02</span></a
+          ><a href="#experience">Experience <span>03</span></a
+          ><a class="nav-contact" href="#contact"
+            >Let’s talk <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section id="home" class="hero shell">
+        <div class="hero-top flex items-center justify-between gap-4">
+          <p class="eyebrow">
+            <span class="status-dot"></span> ABDUL AHAD / UNITY GAME DEVELOPER
+          </p>
+          <span class="edition">PORTFOLIO — 2026</span>
+        </div>
+        <div class="hero-layout">
+          <div>
+            <h1>Built for<br />the <em>player.</em></h1>
+            <div class="hero-bottom">
+              <span class="asterisk" aria-hidden="true">✳</span>
+              <div>
+                <p>
+                  I turn ideas into things you can’t<br class="desktop-break" />
+                  put down. Unity games, from the<br class="desktop-break" />
+                  first mechanic to the final build.
+                </p>
+                <a class="text-link" href="#projects"
+                  >Explore the games <span aria-hidden="true">↘</span></a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-top">
+              <span>THE PLAY DEPARTMENT</span><span>001</span>
+            </div>
+            <div class="orbit-ring ring-one"></div>
+            <div class="orbit-ring ring-two"></div>
+            <div class="gamepad">
+              <div class="dpad"></div>
+              <div class="pad-buttons"><i></i><i></i><i></i><i></i></div>
+              <span class="pad-label">AA / PLAY</span>
+            </div>
+            <div class="art-bottom">
+              <span>BUILT IN UNITY.<br />MADE FOR THE PLAYER.</span
+              ><span class="art-star">✳</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-strip">
+          <span>GAMEPLAY FIRST.</span><span>ANDROID / WEBGL / PC</span
+          ><span>CODE WITH CHARACTER.</span>
+        </div>
+      </section>
+      <section id="projects" class="work-section">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 / SELECTED WORK</p>
+              <h2>A little less talk.<br />A lot more <em>play.</em></h2>
+            </div>
+            <p>
+              Combat, puzzles, open roads.<br />Different worlds. The same
+              attention<br />to how a game feels.
+            </p>
+          </div>
+          <nav
+            class="platform-nav flex flex-wrap gap-3"
+            aria-label="Game platforms"
+          >
+            <a href="#android">Android <span>11</span></a
+            ><a href="#webgl">WebGL <span>—</span></a
+            ><a href="#pc">PC <span>—</span></a>
+          </nav>
+          <section
+            id="android"
+            class="platform-section"
+            aria-labelledby="android-title"
+          >
+            <div class="platform-heading">
+              <h3 id="android-title">Android games<span>01—11</span></h3>
+              <p>Small screen. Full-sized ideas.</p>
+            </div>
+            <div class="game-grid grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              <!-- PROJECT_CARDS -->
+            </div>
+          </section>
+          <div class="other-platforms grid gap-6 md:grid-cols-2">
+            <section
+              id="webgl"
+              class="platform-placeholder"
+              aria-labelledby="webgl-title"
+            >
+              <p class="eyebrow">PLATFORM / 02</p>
+              <h3 id="webgl-title">
+                WebGL games <span aria-hidden="true">↗</span>
+              </h3>
+              <p>
+                Browser games, built in Unity. Work includes titles published on
+                GamePix.
+              </p>
+              <div class="coming-note">
+                Individual project showcases to be added.
+              </div>
+            </section>
+            <section
+              id="pc"
+              class="platform-placeholder"
+              aria-labelledby="pc-title"
+            >
+              <p class="eyebrow">PLATFORM / 03</p>
+              <h3 id="pc-title">PC games <span aria-hidden="true">↗</span></h3>
+              <p>A dedicated home for desktop game projects.</p>
+              <div class="coming-note">No PC projects showcased yet.</div>
+            </section>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="about-section shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / THE DEVELOPER</p>
+            <h2>Good gameplay.<br /><em>Thoughtful code.</em></h2>
+          </div>
+          <span class="about-symbol" aria-hidden="true">{ ✳ }</span>
+        </div>
+        <div class="about-grid grid gap-10 md:grid-cols-2">
+          <p class="about-intro">
+            I’m Abdul Ahad.<br />A Unity developer who enjoys<br />making the
+            details click.
+          </p>
+          <div>
+            <p>
+              I have 2 years of professional experience building mobile and
+              WebGL games, from hyper-casual puzzles to fighting and simulation
+              titles.
+            </p>
+            <p>
+              I work on gameplay systems, build and deployment workflows, and
+              custom Unity editor tools that make production easier for the rest
+              of the team.
+            </p>
+            <div class="skill-list flex flex-wrap gap-2">
+              <span>Unity</span><span>C#</span><span>WebGL</span
+              ><span>Android</span><span>Editor tools</span><span>Git</span
+              ><span>Firebase</span><span>Game analytics</span><span>UFE</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="experience-section shell">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">03 / EXPERIENCE</p>
+            <h2>Behind the <em>builds.</em></h2>
+          </div>
+        </div>
+        <div class="experience-list">
+          <article>
+            <span class="experience-index">01</span>
+            <div>
+              <h3>Luminary Sky Media</h3>
+              <p class="role">Unity Game Developer</p>
+            </div>
+            <p>
+              Hyper-casual mobile games for Android and iOS. Custom Unity editor
+              tools for level design, asset workflows, and team productivity.
+            </p>
+            <span class="experience-type">MOBILE / TOOLS</span>
+          </article>
+          <article>
+            <span class="experience-index">02</span>
+            <div>
+              <h3>Plasma IT Solution</h3>
+              <p class="role">Game Developer · 1.5 years</p>
+            </div>
+            <p>
+              WebGL games published on GamePix, plus fighting and shooting
+              titles. Gameplay programming, builds, and browser/mobile
+              deployment.
+            </p>
+            <span class="experience-type">WEBGL / GAMEPLAY</span>
+          </article>
+          <article>
+            <span class="experience-index">03</span>
+            <div>
+              <h3>Software Flare</h3>
+              <p class="role">Game Development Intern</p>
+            </div>
+            <p>
+              Hands-on Unity development, feature implementation, debugging, and
+              studio production pipelines alongside senior developers.
+            </p>
+            <span class="experience-type">UNITY / DEVELOPMENT</span>
+          </article>
+        </div>
+      </section>
+      <section id="contact" class="contact-section">
+        <div class="shell grid gap-12 lg:grid-cols-2">
+          <div>
+            <p class="eyebrow">04 / NEXT LEVEL</p>
+            <h2>Got a game<br />in <em>mind?</em></h2>
+            <p class="contact-intro">
+              Tell me what you’re building.<br />Let’s make something worth
+              playing.
+            </p>
+            <div class="contact-mark" aria-hidden="true">
+              LET’S<br /><span>PLAY ↗</span>
+            </div>
+          </div>
+          <form id="contact-form">
+            <div class="form-row grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="name">Your name</label
+                ><input
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  minlength="2"
+                  maxlength="80"
+                  placeholder="Player one"
+                  required
+                />
+              </div>
+              <div>
+                <label for="email">Your email</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+            <label for="message">What are we making?</label
+            ><textarea
+              id="message"
+              name="message"
+              rows="5"
+              minlength="20"
+              maxlength="3000"
+              placeholder="A little about your project, timeline, and what you need…"
+              required
+            ></textarea>
+            <div class="honeypot" aria-hidden="true">
+              <label for="website">Leave this field empty</label
+              ><input
+                id="website"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+            <div id="verification"></div>
+            <button id="send-button" class="send-button" type="submit" disabled>
+              <span>Send message</span><span aria-hidden="true">↗</span>
+            </button>
+            <p
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            >
+              Checking message availability…
+            </p>
+            <p class="form-note">
+              Your details are used only to reply to your message.
+            </p>
+            <noscript
+              ><p>Please enable JavaScript to send a message.</p></noscript
+            >
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="shell flex flex-wrap items-center justify-between gap-5">
+      <a class="wordmark" href="#home" aria-label="Back to top"
+        >AA<span>✳</span></a
+      >
+      <p>© <span id="year">2026</span> Abdul Ahad</p>
+      <a class="text-link" href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
