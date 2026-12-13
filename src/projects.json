@@ -2,89 +2,319 @@
   {
     "title": "Kung Fu GYM: Fighting Games",
     "description": "3D kung fu fighting game blending boxing and martial arts combat. Built with Unity and UFE for Android on Google Play.",
-    "tags": ["Unity", "UFE", "Android", "Fighting", "3D"],
+    "tags": [
+      "Unity",
+      "UFE",
+      "Android",
+      "Fighting",
+      "3D"
+    ],
     "number": "01",
     "genre": "Fighting",
-    "motif": "combat"
+    "motif": "combat",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.nexthope.kungfu.gym.fighting.game",
+    "destination": "Google Play"
   },
   {
     "title": "Super Hero Fighting",
-    "description": "Superhero karate fighting experience with dynamic combat, roster of fighters, and arcade-style battles for mobile.",
-    "tags": ["Unity", "UFE", "Android", "Fighting", "3D"],
+    "description": "Superhero karate fighting experience with dynamic combat, roster of fighters, and arcade style battles for mobile.",
+    "tags": [
+      "Unity",
+      "UFE",
+      "Android",
+      "Fighting",
+      "3D"
+    ],
     "number": "02",
     "genre": "Fighting",
-    "motif": "combat"
+    "motif": "combat",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.nexthope.superhero.karate.fighting.games",
+    "destination": "Google Play"
   },
   {
     "title": "Dino Hunting",
     "description": "Wild dinosaur hunting simulator with sniper shooting mechanics, immersive 3D environments, and precision target gameplay.",
-    "tags": ["Unity", "Android", "Hunting", "3D"],
+    "tags": [
+      "Unity",
+      "Android",
+      "Hunting",
+      "3D"
+    ],
     "number": "03",
     "genre": "Hunting",
-    "motif": "scope"
+    "motif": "scope",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.metaphasegames.wild.dinohunting.hunting.sniper.shooting.hunting",
+    "destination": "Google Play"
   },
   {
     "title": "Eat & Dodge",
-    "description": "Fast-paced hyper-casual survival — collect food, dodge blades, and survive increasingly challenging stages.",
-    "tags": ["Unity", "Hyper Casual", "2D", "Android"],
+    "description": "Fast paced hyper casual survival. collect food, dodge blades, and survive increasingly challenging stages.",
+    "tags": [
+      "Unity",
+      "Hyper Casual",
+      "2D",
+      "Android"
+    ],
     "number": "04",
     "genre": "Survival",
-    "motif": "orbit"
+    "motif": "orbit",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.LumiinarySkyMedia.EatAndDodge",
+    "destination": "Google Play"
   },
   {
     "title": "Ocean Swap",
-    "description": "Colorful 2D match-3 puzzle game with ocean-themed levels, swap mechanics, and mobile-friendly session play.",
-    "tags": ["Unity", "Match-3", "2D", "Android"],
+    "description": "Colorful 2D match 3 puzzle game with ocean themed levels, swap mechanics, and mobile friendly session play.",
+    "tags": [
+      "Unity",
+      "Match 3",
+      "2D",
+      "Android"
+    ],
     "number": "05",
-    "genre": "Match-3 Puzzle",
-    "motif": "tiles"
+    "genre": "Match 3 Puzzle",
+    "motif": "tiles",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.LuminarySkyMedia.OceanSwap",
+    "destination": "Google Play"
   },
   {
     "title": "Fun Card Flip",
-    "description": "2D card flip game with engaging memory-style gameplay, polished visuals, and casual mobile-friendly design.",
-    "tags": ["Unity", "Card Game", "2D", "Android"],
+    "description": "2D card flip game with engaging memory style gameplay, polished visuals, and casual mobile friendly design.",
+    "tags": [
+      "Unity",
+      "Card Game",
+      "2D",
+      "Android"
+    ],
     "number": "06",
     "genre": "Memory",
-    "motif": "tiles"
+    "motif": "tiles",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.LuminarySkyMedia.FunCardFlip",
+    "destination": "Google Play"
   },
   {
     "title": "Sniper Gun Game",
-    "description": "Realistic 3D sniper FPS with assassin missions, weapon variety, and action-packed shooting sequences on Android.",
-    "tags": ["Unity", "Android", "Action", "3D"],
+    "description": "Realistic 3D sniper FPS with assassin missions, weapon variety, and action packed shooting sequences on Android.",
+    "tags": [
+      "Unity",
+      "Android",
+      "Action",
+      "3D"
+    ],
     "number": "07",
     "genre": "FPS / Shooter",
-    "motif": "scope"
+    "motif": "scope",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.nexthope.real.sniper3d.assasin.shooter.fps.shooting.games",
+    "destination": "Google Play"
   },
   {
     "title": "Monster Truck",
-    "description": "3D offroad monster truck racing on muddy, snow, and desert tracks. Realistic physics, multiple 4x4 trucks, and thrilling hill-climb stunt gameplay by Game Dice.",
-    "tags": ["Unity", "Racing", "3D", "Android"],
+    "description": "3D offroad monster truck racing on muddy, snow, and desert tracks. Realistic physics, multiple 4x4 trucks, and thrilling hill climb stunt gameplay by Game Dice.",
+    "tags": [
+      "Unity",
+      "Racing",
+      "3D",
+      "Android"
+    ],
     "number": "08",
     "genre": "Racing",
-    "motif": "track"
+    "motif": "track",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.GameDiceStudio.OffroadCargoPickup",
+    "destination": "Google Play"
   },
   {
     "title": "ArrowDom Puzzle",
-    "description": "2D hyper-casual arrow puzzle — clear paths, escape the dome, and solve increasingly tricky levels with simple one-touch controls.",
-    "tags": ["Unity", "2D", "Android", "Hyper Casual"],
+    "description": "2D hyper casual arrow puzzle. clear paths, escape the dome, and solve increasingly tricky levels with simple one touch controls.",
+    "tags": [
+      "Unity",
+      "2D",
+      "Android",
+      "Hyper Casual"
+    ],
     "number": "09",
     "genre": "Puzzle",
-    "motif": "arrows"
+    "motif": "arrows",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.gd.arrowdome.go.arrowout.escape",
+    "destination": "Google Play"
   },
   {
     "title": "Off Road 4x4 Driving Simulator",
-    "description": "3D off-road pickup truck simulator with rugged terrain, realistic driving physics, and challenging outdoor tracks by Game Dice.",
-    "tags": ["Unity", "3D", "Android", "Simulator"],
+    "description": "3D off road pickup truck simulator with rugged terrain, realistic driving physics, and challenging outdoor tracks by Game Dice.",
+    "tags": [
+      "Unity",
+      "3D",
+      "Android",
+      "Simulator"
+    ],
     "number": "10",
     "genre": "Driving Simulation",
-    "motif": "track"
+    "motif": "track",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.GameDice.OffRoadRussianPickupTruck3D",
+    "destination": "Google Play"
   },
   {
     "title": "Coach Simulator",
-    "description": "3D coach bus driving simulator — navigate roads, master bus controls, and enjoy realistic vehicle handling on Android.",
-    "tags": ["Unity", "3D", "Android", "Simulator"],
+    "description": "3D coach bus driving simulator. navigate roads, master bus controls, and enjoy realistic vehicle handling on Android.",
+    "tags": [
+      "Unity",
+      "3D",
+      "Android",
+      "Simulator"
+    ],
     "number": "11",
     "genre": "Bus Simulation",
-    "motif": "track"
+    "motif": "track",
+    "platform": "Android",
+    "url": "https://play.google.com/store/apps/details?id=com.gamedice.coach.bus.driving.simulator",
+    "destination": "Google Play"
+  },
+  {
+    "title": "Glossy Nails",
+    "platform": "WebGL",
+    "genre": "Beauty",
+    "motif": "tiles",
+    "number": "01",
+    "description": "Play Glossy Nails in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/glossy-nails/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Jumpy Rabbit",
+    "platform": "WebGL",
+    "genre": "Arcade",
+    "motif": "orbit",
+    "number": "02",
+    "description": "Play Jumpy Rabbit in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/jumpy-rabbit/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Clicky Defense",
+    "platform": "WebGL",
+    "genre": "Defense",
+    "motif": "scope",
+    "number": "03",
+    "description": "Play Clicky Defense in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/clicky-defense/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Boom Blast",
+    "platform": "WebGL",
+    "genre": "Arcade",
+    "motif": "orbit",
+    "number": "04",
+    "description": "Play Boom Blast in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/boom-blast/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Mine Shine",
+    "platform": "WebGL",
+    "genre": "Casual",
+    "motif": "tiles",
+    "number": "05",
+    "description": "Play Mine Shine in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/mine-shine/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Parking Jam 3D",
+    "platform": "WebGL",
+    "genre": "Parking Puzzle",
+    "motif": "track",
+    "number": "06",
+    "description": "Play Parking Jam 3D in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/parking-jam-3d-car-parking-jam/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Ocean Swap",
+    "platform": "WebGL",
+    "genre": "Match 3 Puzzle",
+    "motif": "tiles",
+    "number": "07",
+    "description": "Play Ocean Swap in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/ocean-swap/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Pick and Build",
+    "platform": "WebGL",
+    "genre": "Building",
+    "motif": "tiles",
+    "number": "08",
+    "description": "Play Pick and Build in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/pick-and-build/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Drive Out: Traffic Jam",
+    "platform": "WebGL",
+    "genre": "Traffic Puzzle",
+    "motif": "track",
+    "number": "09",
+    "description": "Play Drive Out: Traffic Jam in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/drive-out-traffic-jam/",
+    "destination": "Pop Games"
+  },
+  {
+    "title": "Air Hockey Club",
+    "platform": "WebGL",
+    "genre": "Sports",
+    "motif": "combat",
+    "number": "10",
+    "description": "Play Air Hockey Club in your browser on Pop Games.",
+    "tags": [
+      "WebGL",
+      "Browser"
+    ],
+    "url": "https://pop.games/games/air-hockey-club/",
+    "destination": "Pop Games"
   }
 ]

@@ -190,3 +190,69 @@ async function initContact() {
   }
 }
 initContact();
+
+// Each platform has its own progressive disclosure; search covers every card.
+const platformButtons = [...document.querySelectorAll('[data-platform]')];
+const search = document.querySelector('#project-search');
+const library = ['android','webgl','pc'].map(id => {
+ const section=document.getElementById(id);
+ const cards=[...section.querySelectorAll('.game-card')];
+ const more=document.createElement('button');
+ more.type='button'; more.className='show-more';
+ section.append(more);
+ const group={id,section,cards,more,limit:6};
+ more.addEventListener('click',()=>{group.limit+=6;updateProjects();});
+ return group;
+});
+let activePlatform='all';
+function updateProjects(){
+ const query=search.value.trim().toLowerCase();let matches=0,shown=0;
+ for(const group of library){
+  const selected=activePlatform==='all'||activePlatform===group.id;
+  const found=group.cards.filter(card=>card.textContent.toLowerCase().includes(query));
+  group.section.hidden=!selected||(query!==''&&found.length===0);
+  group.cards.forEach(card=>{card.hidden=!selected||!found.includes(card)||found.indexOf(card)>=group.limit;});
+  group.more.hidden=!selected||found.length<=group.limit;
+  group.more.textContent='Show more '+(group.id==='webgl'?'WebGL':'Android')+' games ('+Math.max(0,found.length-group.limit)+' remaining)';
+  if(selected){matches+=found.length;shown+=Math.min(found.length,group.limit);}
+ }
+ document.querySelector('#project-results').textContent=matches?`Showing ${shown} of ${matches} games`:(activePlatform==='pc'&&!query?'PC projects coming later.':'No games match your search.');
+ platformButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.platform===activePlatform)));
+}
+platformButtons.forEach(button=>button.addEventListener('click',()=>{activePlatform=button.dataset.platform;library.forEach(g=>g.limit=6);updateProjects();}));
+search.addEventListener('input',()=>{library.forEach(g=>g.limit=6);updateProjects();});
+updateProjects();
+
+// Short entrance animations only when content enters view; nothing is hidden
+// by default, so no-JS pages and newly filtered cards remain readable.
+const entranceObserver = new IntersectionObserver(entries=>{
+ for(const entry of entries){
+  if(!entry.isIntersecting)continue;
+  entranceObserver.unobserve(entry.target);
+  if(!motion.matches)entry.target.animate([{opacity:.35,transform:'translateY(18px)'},{opacity:1,transform:'translateY(0)'}],{duration:480,easing:'cubic-bezier(.2,.7,.2,1)'});
+ }
+},{threshold:.08});
+document.querySelectorAll('.section-heading,.game-card,.experience-list article').forEach(el=>entranceObserver.observe(el));
+motion.addEventListener('change',()=>{if(motion.matches)document.getAnimations().forEach(animation=>animation.cancel());});
+document.querySelectorAll('[data-open-platform]').forEach(link=>link.addEventListener('click',()=>{activePlatform=link.dataset.openPlatform;search.value='';library.forEach(group=>group.limit=6);updateProjects();}));
+
+// The stretched button makes the whole card interactive, including keyboard use.
+const leaveDialog = document.querySelector('#leave-dialog');
+const leaveContinue = document.querySelector('#leave-continue');
+let launchSource;
+document.querySelector('#projects').addEventListener('click',event=>{
+ const trigger=event.target.closest('.game-launch');
+ if(!trigger)return;
+ const url=new URL(trigger.dataset.url);
+ if(url.protocol!=='https:')return;
+ launchSource=trigger;
+ document.querySelector('#leave-platform').textContent=trigger.dataset.destination;
+ document.querySelector('#leave-game').textContent=trigger.dataset.game;
+ leaveContinue.href=url.href;
+ leaveDialog.showModal();
+ document.querySelector('#leave-cancel').focus();
+});
+document.querySelector('#leave-cancel').addEventListener('click',()=>leaveDialog.close());
+leaveContinue.addEventListener('click',()=>leaveDialog.close());
+leaveDialog.addEventListener('click',event=>{if(event.target===leaveDialog){const r=leaveDialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)leaveDialog.close();}});
+leaveDialog.addEventListener('close',()=>{launchSource?.focus();});

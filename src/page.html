@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Abdul Ahad — Unity game developer. Android games, WebGL experiences, and tools for better gameplay workflows."
+      content="Skipper. Unity game developer. Android games, WebGL experiences, and tools for better gameplay workflows."
     />
     <meta name="theme-color" content="#100d12" />
-    <title>Abdul Ahad — Games, made to play.</title>
+    <title>Skipper Makes Games</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./assets/styles.css" />
     <script src="./assets/app.js" defer></script>
@@ -21,17 +21,10 @@
         class="shell flex items-center justify-between gap-6"
         aria-label="Main navigation"
       >
-        <a class="wordmark" href="#home" aria-label="Abdul Ahad home"
-          >AA<span>✳</span></a
-        ><span class="nav-caption">INDEPENDENT MIND.<br />PLAYABLE IDEAS.</span
-        ><button
-          id="menu-toggle"
-          class="menu-toggle"
-          aria-expanded="false"
-          aria-controls="nav-links"
+        <a class="wordmark" href="#home" aria-label="Skipper home"
+          >S<span>✳</span></a
         >
-          Menu <span aria-hidden="true">+</span>
-        </button>
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu <span aria-hidden="true">+</span></button>
         <div id="nav-links" class="nav-links">
           <a href="#projects">Selected work <span>01</span></a
           ><a href="#about">About <span>02</span></a
@@ -46,13 +39,13 @@
       <section id="home" class="hero shell">
         <div class="hero-top flex items-center justify-between gap-4">
           <p class="eyebrow">
-            <span class="status-dot"></span> ABDUL AHAD / UNITY GAME DEVELOPER
+            <span class="status-dot"></span> Skipper / UNITY GAME DEVELOPER
           </p>
-          <span class="edition">PORTFOLIO — 2026</span>
+
         </div>
         <div class="hero-layout">
           <div>
-            <h1>Built for<br />the <em>player.</em></h1>
+            <h1>Skipper<br />Makes <em>Games</em></h1>
             <div class="hero-bottom">
               <span class="asterisk" aria-hidden="true">✳</span>
               <div>
@@ -67,7 +60,7 @@
               </div>
             </div>
           </div>
-          <div class="hero-art" aria-hidden="true">
+          <div class="hero-art" aria-hidden="true"><span class="scene-orbit orbit-a"></span><span class="scene-orbit orbit-b"></span><div class="scene-badge badge-top"><span>✦</span> IDEAS INTO PLAY</div><div class="scene-badge badge-bottom"><span>▶</span> ONE MORE ROUND.</div>
             <div class="art-top">
               <span>THE PLAY DEPARTMENT</span><span>001</span>
             </div>
@@ -76,7 +69,7 @@
             <div class="gamepad">
               <div class="dpad"></div>
               <div class="pad-buttons"><i></i><i></i><i></i><i></i></div>
-              <span class="pad-label">AA / PLAY</span>
+              <span class="pad-label">SKIPPER / PLAY</span>
             </div>
             <div class="art-bottom">
               <span>BUILT IN UNITY.<br />MADE FOR THE PLAYER.</span
@@ -84,10 +77,7 @@
             </div>
           </div>
         </div>
-        <div class="hero-strip">
-          <span>GAMEPLAY FIRST.</span><span>ANDROID / WEBGL / PC</span
-          ><span>CODE WITH CHARACTER.</span>
-        </div>
+        <div class="hero-facts"><div><strong><span class="stat-number">21</span></strong><span class="stat-label">Games</span></div><div><strong><span class="stat-number">2</span><span class="stat-symbol" aria-hidden="true">+</span><span class="sr-only">plus</span></strong><span class="stat-label">Years in Unity</span></div><a href="#webgl" data-open-platform="webgl"><strong><span class="stat-number">10</span><svg class="stat-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></strong><span class="stat-label">WebGL games</span></a></div>
       </section>
       <section id="projects" class="work-section">
         <div class="shell">
@@ -96,58 +86,29 @@
               <p class="eyebrow">01 / SELECTED WORK</p>
               <h2>A little less talk.<br />A lot more <em>play.</em></h2>
             </div>
-            <p>
-              Combat, puzzles, open roads.<br />Different worlds. The same
-              attention<br />to how a game feels.
-            </p>
+
           </div>
-          <nav
-            class="platform-nav flex flex-wrap gap-3"
-            aria-label="Game platforms"
-          >
-            <a href="#android">Android <span>11</span></a
-            ><a href="#webgl">WebGL <span>—</span></a
-            ><a href="#pc">PC <span>—</span></a>
-          </nav>
+          <div class="project-tools"><div class="platform-nav flex flex-wrap gap-3" role="group" aria-label="Filter game platform"><button type="button" data-platform="all" aria-pressed="true">All games <span>21</span></button><button type="button" data-platform="android" aria-pressed="false">Android <span>11</span></button><button type="button" data-platform="webgl" aria-pressed="false">WebGL <span>10</span></button><button type="button" data-platform="pc" aria-pressed="false">PC <span>0</span></button></div><label class="search-label" for="project-search">Find a game<input type="search" id="project-search" placeholder="Search title or genre…" /></label><p id="project-results" role="status" aria-live="polite"></p></div>
           <section
             id="android"
             class="platform-section"
             aria-labelledby="android-title"
           >
             <div class="platform-heading">
-              <h3 id="android-title">Android games<span>01—11</span></h3>
-              <p>Small screen. Full-sized ideas.</p>
+              <h3 id="android-title">Android games<span>11 games</span></h3>
+
             </div>
             <div class="game-grid grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               <!-- PROJECT_CARDS -->
             </div>
           </section>
-          <div class="other-platforms grid gap-6 md:grid-cols-2">
-            <section
-              id="webgl"
-              class="platform-placeholder"
-              aria-labelledby="webgl-title"
-            >
-              <p class="eyebrow">PLATFORM / 02</p>
-              <h3 id="webgl-title">
-                WebGL games <span aria-hidden="true">↗</span>
-              </h3>
-              <p>
-                Browser games, built in Unity. Work includes titles published on
-                GamePix.
-              </p>
-              <div class="coming-note">
-                Individual project showcases to be added.
-              </div>
-            </section>
-            <section
-              id="pc"
+          <section id="webgl" class="platform-section" aria-labelledby="webgl-title"><div class="platform-heading"><h3 id="webgl-title">WebGL games<span>10 games</span></h3></div><div class="game-grid grid gap-6 md:grid-cols-2 lg:grid-cols-3"><!-- WEBGL_CARDS --></div></section><div class="other-platforms"><section id="pc"
               class="platform-placeholder"
               aria-labelledby="pc-title"
             >
               <p class="eyebrow">PLATFORM / 03</p>
               <h3 id="pc-title">PC games <span aria-hidden="true">↗</span></h3>
-              <p>A dedicated home for desktop game projects.</p>
+
               <div class="coming-note">No PC projects showcased yet.</div>
             </section>
           </div>
@@ -163,13 +124,13 @@
         </div>
         <div class="about-grid grid gap-10 md:grid-cols-2">
           <p class="about-intro">
-            I’m Abdul Ahad.<br />A Unity developer who enjoys<br />making the
+            I’m Skipper.<br />A Unity developer who enjoys<br />making the
             details click.
           </p>
           <div>
             <p>
               I have 2 years of professional experience building mobile and
-              WebGL games, from hyper-casual puzzles to fighting and simulation
+              WebGL games, from hyper casual puzzles to fighting and simulation
               titles.
             </p>
             <p>
@@ -177,10 +138,23 @@
               custom Unity editor tools that make production easier for the rest
               of the team.
             </p>
-            <div class="skill-list flex flex-wrap gap-2">
-              <span>Unity</span><span>C#</span><span>WebGL</span
-              ><span>Android</span><span>Editor tools</span><span>Git</span
-              ><span>Firebase</span><span>Game analytics</span><span>UFE</span>
+            <div class="skill-groups" aria-label="Skills and expertise">
+              <section class="skill-group" aria-labelledby="skills-development">
+                <h3 id="skills-development">Game Development</h3>
+                <ul class="skill-list" role="list"><li>Unity</li><li>C#</li><li>Android</li><li>WebGL</li><li>Unity Editor Tools</li></ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skills-optimization">
+                <h3 id="skills-optimization">Performance &amp; Optimization</h3>
+                <ul class="skill-list" role="list"><li>Memory Optimization</li><li>Storage Optimization</li></ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skills-analytics">
+                <h3 id="skills-analytics">Analytics &amp; Experimentation</h3>
+                <ul class="skill-list" role="list"><li>Firebase Analytics</li><li>Firebase Event Tracking</li><li>Firebase A/B Testing</li><li>Game Analytics</li></ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skills-collaboration">
+                <h3 id="skills-collaboration">Collaboration &amp; Leadership</h3>
+                <ul class="skill-list" role="list"><li>Git</li><li>GitHub</li><li>Team Management</li></ul>
+              </section>
             </div>
           </div>
         </div>
@@ -200,7 +174,7 @@
               <p class="role">Unity Game Developer</p>
             </div>
             <p>
-              Hyper-casual mobile games for Android and iOS. Custom Unity editor
+              Hyper casual mobile games for Android and iOS. Custom Unity editor
               tools for level design, asset workflows, and team productivity.
             </p>
             <span class="experience-type">MOBILE / TOOLS</span>
@@ -225,7 +199,7 @@
               <p class="role">Game Development Intern</p>
             </div>
             <p>
-              Hands-on Unity development, feature implementation, debugging, and
+              Hands on Unity development, feature implementation, debugging, and
               studio production pipelines alongside senior developers.
             </p>
             <span class="experience-type">UNITY / DEVELOPMENT</span>
@@ -315,10 +289,10 @@
     </main>
     <footer class="shell flex flex-wrap items-center justify-between gap-5">
       <a class="wordmark" href="#home" aria-label="Back to top"
-        >AA<span>✳</span></a
+        >S<span>✳</span></a
       >
-      <p>© <span id="year">2026</span> Abdul Ahad</p>
+      <p>© <span id="year">2026</span> Skipper</p>
       <a class="text-link" href="#home">Back to top ↑</a>
     </footer>
-  </body>
+  <dialog id="leave-dialog" aria-labelledby="leave-title" aria-describedby="leave-description"><div class="leave-dialog-inner"><p class="eyebrow">EXTERNAL GAME</p><h2 id="leave-title">Leave this page?</h2><p id="leave-description">You’re about to leave this portfolio and be directed to <strong id="leave-platform"></strong> in a new tab.</p><p id="leave-game"></p><div class="leave-actions"><button type="button" id="leave-cancel">Stay here</button><a id="leave-continue" target="_blank" rel="noopener noreferrer">Continue <span aria-hidden="true">↗</span></a></div></div></dialog></body>
 </html>

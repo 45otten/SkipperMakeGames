@@ -56,7 +56,7 @@ try {
         .querySelector("#form-status")
         .textContent.includes("not available yet"),
     );
-    assert.equal(await page.locator(".game-card").count(), 11);
+    assert.equal(await page.locator(".game-card").count(), 21);
     assert.equal(
       await page
         .locator("#experience")
@@ -64,7 +64,7 @@ try {
         .then((text) => /Game Dice/i.test(text)),
       false,
     );
-    assert.equal(await page.locator('a[href^="http"]').count(), 0);
+    assert.equal(await page.locator('.game-launch').count(), 21);
     assert.equal(await page.locator("#send-button").isDisabled(), true);
     assert.equal(
       await page.evaluate(
@@ -97,6 +97,44 @@ try {
       );
     }
   }
+  await page.locator('[data-platform="webgl"]').click();
+  assert.equal(await page.locator('.game-card:visible').count(),6);
+  await page.locator('#webgl .show-more').click();
+  assert.equal(await page.locator('.game-card:visible').count(),10);
+  await page.locator('#project-search').fill('hockey');
+  assert.equal(await page.locator('.game-card:visible').count(),1);
+  assert.match(await page.locator('.game-card:visible').innerText(),/Air Hockey Club/);
+  await page.locator('#project-search').fill('no-such-game');
+  assert.equal(await page.locator('.game-card:visible').count(),0);
+  await page.locator('#project-search').fill('');
+  await page.locator('[data-platform="pc"]').click();
+  assert.equal(await page.locator('#pc').isVisible(),true);
+  page.setDefaultTimeout(10000);
+  await page.locator('[data-platform="android"]').click();
+  await page.locator('#android').scrollIntoViewIfNeeded();
+  { const box=await page.locator('#android .game-cover').first().boundingBox(); await page.mouse.click(box.x+box.width/2,box.y+box.height/2); }
+  assert.equal(await page.locator('#leave-dialog').isVisible(),true);
+  assert.equal(await page.locator('#leave-platform').textContent(),'Google Play');
+  await page.locator('#leave-cancel').click();
+  assert.equal(await page.locator('#leave-dialog').isVisible(),false);
+  await page.locator('#android .game-launch').first().focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await page.locator('#leave-dialog').isVisible(),true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#leave-dialog').isVisible(),false);
+  await page.locator('[data-platform="webgl"]').click();
+  { const box=await page.locator('#webgl .game-cover').first().boundingBox(); await page.mouse.click(box.x+box.width/2,box.y+box.height/2); }
+  assert.equal(await page.locator('#leave-platform').textContent(),'Pop Games');
+  const destination=await page.locator('#leave-continue').getAttribute('href');
+  assert.equal(destination,'https://pop.games/games/glossy-nails/');
+  await page.context().route('https://pop.games/**',route=>route.fulfill({body:'Test game destination',contentType:'text/plain'}));
+  const popupPromise=page.waitForEvent('popup');
+  await page.locator('#leave-continue').click();
+  const popup=await popupPromise;
+  await popup.waitForLoadState();
+  assert.equal(popup.url(),destination);
+  await popup.close();
+  assert.equal(await page.locator('#leave-dialog').isVisible(),false);
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.setViewportSize({ width: 1440, height: 960 });
   assert.equal(await page.locator("#cursor-trail").isVisible(), false);
@@ -109,7 +147,7 @@ try {
       .evaluate((el) => getComputedStyle(el).backgroundColor),
     "rgb(16, 13, 18)",
   );
-  assert.equal(await page.locator(".game-card").count(), 11);
+  assert.equal(await page.locator(".game-card").count(), 21);
   await page.goto(pathToFileURL(path.resolve("index.html")).href);
   await page.evaluate(() => document.fonts.ready);
   assert.equal(
@@ -118,7 +156,7 @@ try {
       .evaluate((el) => getComputedStyle(el).backgroundColor),
     "rgb(16, 13, 18)",
   );
-  assert.equal(await page.locator(".game-card").count(), 11);
+  assert.equal(await page.locator(".game-card").count(), 21);
   assert.equal(
     await page.evaluate(() => document.fonts.check('500 16px "Space Grotesk"')),
     true,

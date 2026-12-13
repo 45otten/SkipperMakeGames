@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Abdul Ahad — Unity game developer. Android games, WebGL experiences, and tools for better gameplay workflows."
+      content="Skipper. Unity game developer. Android games, WebGL experiences, and tools for better gameplay workflows."
     />
     <meta name="theme-color" content="#100d12" />
-    <title>Abdul Ahad — Games, made to play.</title>
+    <title>Skipper Makes Games</title>
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./assets/styles.css" />
     <script src="./assets/app.js" defer></script>
@@ -21,17 +21,10 @@
         class="shell flex items-center justify-between gap-6"
         aria-label="Main navigation"
       >
-        <a class="wordmark" href="#home" aria-label="Abdul Ahad home"
-          >AA<span>✳</span></a
-        ><span class="nav-caption">INDEPENDENT MIND.<br />PLAYABLE IDEAS.</span
-        ><button
-          id="menu-toggle"
-          class="menu-toggle"
-          aria-expanded="false"
-          aria-controls="nav-links"
+        <a class="wordmark" href="#home" aria-label="Skipper home"
+          >S<span>✳</span></a
         >
-          Menu <span aria-hidden="true">+</span>
-        </button>
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu <span aria-hidden="true">+</span></button>
         <div id="nav-links" class="nav-links">
           <a href="#projects">Selected work <span>01</span></a
           ><a href="#about">About <span>02</span></a
@@ -46,13 +39,13 @@
       <section id="home" class="hero shell">
         <div class="hero-top flex items-center justify-between gap-4">
           <p class="eyebrow">
-            <span class="status-dot"></span> ABDUL AHAD / UNITY GAME DEVELOPER
+            <span class="status-dot"></span> Skipper / UNITY GAME DEVELOPER
           </p>
-          <span class="edition">PORTFOLIO — 2026</span>
+
         </div>
         <div class="hero-layout">
           <div>
-            <h1>Built for<br />the <em>player.</em></h1>
+            <h1>Skipper<br />Makes <em>Games</em></h1>
             <div class="hero-bottom">
               <span class="asterisk" aria-hidden="true">✳</span>
               <div>
@@ -67,7 +60,7 @@
               </div>
             </div>
           </div>
-          <div class="hero-art" aria-hidden="true">
+          <div class="hero-art" aria-hidden="true"><span class="scene-orbit orbit-a"></span><span class="scene-orbit orbit-b"></span><div class="scene-badge badge-top"><span>✦</span> IDEAS INTO PLAY</div><div class="scene-badge badge-bottom"><span>▶</span> ONE MORE ROUND.</div>
             <div class="art-top">
               <span>THE PLAY DEPARTMENT</span><span>001</span>
             </div>
@@ -76,7 +69,7 @@
             <div class="gamepad">
               <div class="dpad"></div>
               <div class="pad-buttons"><i></i><i></i><i></i><i></i></div>
-              <span class="pad-label">AA / PLAY</span>
+              <span class="pad-label">SKIPPER / PLAY</span>
             </div>
             <div class="art-bottom">
               <span>BUILT IN UNITY.<br />MADE FOR THE PLAYER.</span
@@ -84,10 +77,7 @@
             </div>
           </div>
         </div>
-        <div class="hero-strip">
-          <span>GAMEPLAY FIRST.</span><span>ANDROID / WEBGL / PC</span
-          ><span>CODE WITH CHARACTER.</span>
-        </div>
+        <div class="hero-facts"><div><strong><span class="stat-number">21</span></strong><span class="stat-label">Games</span></div><div><strong><span class="stat-number">2</span><span class="stat-symbol" aria-hidden="true">+</span><span class="sr-only">plus</span></strong><span class="stat-label">Years in Unity</span></div><a href="#webgl" data-open-platform="webgl"><strong><span class="stat-number">10</span><svg class="stat-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></strong><span class="stat-label">WebGL games</span></a></div>
       </section>
       <section id="projects" class="work-section">
         <div class="shell">
@@ -96,68 +86,48 @@
               <p class="eyebrow">01 / SELECTED WORK</p>
               <h2>A little less talk.<br />A lot more <em>play.</em></h2>
             </div>
-            <p>
-              Combat, puzzles, open roads.<br />Different worlds. The same
-              attention<br />to how a game feels.
-            </p>
+
           </div>
-          <nav
-            class="platform-nav flex flex-wrap gap-3"
-            aria-label="Game platforms"
-          >
-            <a href="#android">Android <span>11</span></a
-            ><a href="#webgl">WebGL <span>—</span></a
-            ><a href="#pc">PC <span>—</span></a>
-          </nav>
+          <div class="project-tools"><div class="platform-nav flex flex-wrap gap-3" role="group" aria-label="Filter game platform"><button type="button" data-platform="all" aria-pressed="true">All games <span>21</span></button><button type="button" data-platform="android" aria-pressed="false">Android <span>11</span></button><button type="button" data-platform="webgl" aria-pressed="false">WebGL <span>10</span></button><button type="button" data-platform="pc" aria-pressed="false">PC <span>0</span></button></div><label class="search-label" for="project-search">Find a game<input type="search" id="project-search" placeholder="Search title or genre…" /></label><p id="project-results" role="status" aria-live="polite"></p></div>
           <section
             id="android"
             class="platform-section"
             aria-labelledby="android-title"
           >
             <div class="platform-heading">
-              <h3 id="android-title">Android games<span>01—11</span></h3>
-              <p>Small screen. Full-sized ideas.</p>
+              <h3 id="android-title">Android games<span>11 games</span></h3>
+
             </div>
             <div class="game-grid grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              <article class="game-card"><div class="game-cover motif-combat" aria-hidden="true"><span class="cover-index">AA / 01</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Fighting</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Fighting</span></p><h4>Kung Fu GYM: Fighting Games</h4><p>3D kung fu fighting game blending boxing and martial arts combat. Built with Unity and UFE for Android on Google Play.</p><div class="tags"><span>Unity</span><span>UFE</span><span>Fighting</span><span>3D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-combat" aria-hidden="true"><span class="cover-index">AA / 02</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Fighting</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Fighting</span></p><h4>Super Hero Fighting</h4><p>Superhero karate fighting experience with dynamic combat, roster of fighters, and arcade-style battles for mobile.</p><div class="tags"><span>Unity</span><span>UFE</span><span>Fighting</span><span>3D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-scope" aria-hidden="true"><span class="cover-index">AA / 03</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Hunting</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Hunting</span></p><h4>Dino Hunting</h4><p>Wild dinosaur hunting simulator with sniper shooting mechanics, immersive 3D environments, and precision target gameplay.</p><div class="tags"><span>Unity</span><span>Hunting</span><span>3D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-orbit" aria-hidden="true"><span class="cover-index">AA / 04</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Survival</span><span class="cover-caption">2D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Survival</span></p><h4>Eat &amp; Dodge</h4><p>Fast-paced hyper-casual survival — collect food, dodge blades, and survive increasingly challenging stages.</p><div class="tags"><span>Unity</span><span>Hyper Casual</span><span>2D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">AA / 05</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Match-3 Puzzle</span><span class="cover-caption">2D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Match-3 Puzzle</span></p><h4>Ocean Swap</h4><p>Colorful 2D match-3 puzzle game with ocean-themed levels, swap mechanics, and mobile-friendly session play.</p><div class="tags"><span>Unity</span><span>Match-3</span><span>2D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">AA / 06</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Memory</span><span class="cover-caption">2D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Memory</span></p><h4>Fun Card Flip</h4><p>2D card flip game with engaging memory-style gameplay, polished visuals, and casual mobile-friendly design.</p><div class="tags"><span>Unity</span><span>Card Game</span><span>2D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-scope" aria-hidden="true"><span class="cover-index">AA / 07</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">FPS / Shooter</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ FPS / Shooter</span></p><h4>Sniper Gun Game</h4><p>Realistic 3D sniper FPS with assassin missions, weapon variety, and action-packed shooting sequences on Android.</p><div class="tags"><span>Unity</span><span>Action</span><span>3D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">AA / 08</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Racing</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Racing</span></p><h4>Monster Truck</h4><p>3D offroad monster truck racing on muddy, snow, and desert tracks. Realistic physics, multiple 4x4 trucks, and thrilling hill-climb stunt gameplay by Game Dice.</p><div class="tags"><span>Unity</span><span>Racing</span><span>3D</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-arrows" aria-hidden="true"><span class="cover-index">AA / 09</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Puzzle</span><span class="cover-caption">2D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Puzzle</span></p><h4>ArrowDom Puzzle</h4><p>2D hyper-casual arrow puzzle — clear paths, escape the dome, and solve increasingly tricky levels with simple one-touch controls.</p><div class="tags"><span>Unity</span><span>2D</span><span>Hyper Casual</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">AA / 10</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Driving Simulation</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Driving Simulation</span></p><h4>Off Road 4x4 Driving Simulator</h4><p>3D off-road pickup truck simulator with rugged terrain, realistic driving physics, and challenging outdoor tracks by Game Dice.</p><div class="tags"><span>Unity</span><span>3D</span><span>Simulator</span></div></div></article>
-<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">AA / 11</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Bus Simulation</span><span class="cover-caption">3D / UNITY</span></div><div class="game-body"><p class="eyebrow">ANDROID <span>/ Bus Simulation</span></p><h4>Coach Simulator</h4><p>3D coach bus driving simulator — navigate roads, master bus controls, and enjoy realistic vehicle handling on Android.</p><div class="tags"><span>Unity</span><span>3D</span><span>Simulator</span></div></div></article>
+              <article class="game-card"><div class="game-cover motif-combat" aria-hidden="true"><span class="cover-index">SK / 01</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Fighting</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Fighting</span></p><h4>Kung Fu GYM: Fighting Games</h4><p>3D kung fu fighting game blending boxing and martial arts combat. Built with Unity and UFE for Android on Google Play.</p><div class="tags"><span>Unity</span><span>UFE</span><span>Fighting</span><span>3D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.nexthope.kungfu.gym.fighting.game" data-destination="Google Play" data-game="Kung Fu GYM: Fighting Games" aria-label="Open Kung Fu GYM: Fighting Games on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-combat" aria-hidden="true"><span class="cover-index">SK / 02</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Fighting</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Fighting</span></p><h4>Super Hero Fighting</h4><p>Superhero karate fighting experience with dynamic combat, roster of fighters, and arcade style battles for mobile.</p><div class="tags"><span>Unity</span><span>UFE</span><span>Fighting</span><span>3D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.nexthope.superhero.karate.fighting.games" data-destination="Google Play" data-game="Super Hero Fighting" aria-label="Open Super Hero Fighting on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-scope" aria-hidden="true"><span class="cover-index">SK / 03</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Hunting</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Hunting</span></p><h4>Dino Hunting</h4><p>Wild dinosaur hunting simulator with sniper shooting mechanics, immersive 3D environments, and precision target gameplay.</p><div class="tags"><span>Unity</span><span>Hunting</span><span>3D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.metaphasegames.wild.dinohunting.hunting.sniper.shooting.hunting" data-destination="Google Play" data-game="Dino Hunting" aria-label="Open Dino Hunting on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-orbit" aria-hidden="true"><span class="cover-index">SK / 04</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Survival</span><span class="cover-caption">2D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Survival</span></p><h4>Eat &amp; Dodge</h4><p>Fast paced hyper casual survival. collect food, dodge blades, and survive increasingly challenging stages.</p><div class="tags"><span>Unity</span><span>Hyper Casual</span><span>2D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.LumiinarySkyMedia.EatAndDodge" data-destination="Google Play" data-game="Eat &amp; Dodge" aria-label="Open Eat &amp; Dodge on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">SK / 05</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Match 3 Puzzle</span><span class="cover-caption">2D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Match 3 Puzzle</span></p><h4>Ocean Swap</h4><p>Colorful 2D match 3 puzzle game with ocean themed levels, swap mechanics, and mobile friendly session play.</p><div class="tags"><span>Unity</span><span>Match 3</span><span>2D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.LuminarySkyMedia.OceanSwap" data-destination="Google Play" data-game="Ocean Swap" aria-label="Open Ocean Swap on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">SK / 06</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Memory</span><span class="cover-caption">2D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Memory</span></p><h4>Fun Card Flip</h4><p>2D card flip game with engaging memory style gameplay, polished visuals, and casual mobile friendly design.</p><div class="tags"><span>Unity</span><span>Card Game</span><span>2D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.LuminarySkyMedia.FunCardFlip" data-destination="Google Play" data-game="Fun Card Flip" aria-label="Open Fun Card Flip on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-scope" aria-hidden="true"><span class="cover-index">SK / 07</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">FPS / Shooter</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ FPS / Shooter</span></p><h4>Sniper Gun Game</h4><p>Realistic 3D sniper FPS with assassin missions, weapon variety, and action packed shooting sequences on Android.</p><div class="tags"><span>Unity</span><span>Action</span><span>3D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.nexthope.real.sniper3d.assasin.shooter.fps.shooting.games" data-destination="Google Play" data-game="Sniper Gun Game" aria-label="Open Sniper Gun Game on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">SK / 08</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Racing</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Racing</span></p><h4>Monster Truck</h4><p>3D offroad monster truck racing on muddy, snow, and desert tracks. Realistic physics, multiple 4x4 trucks, and thrilling hill climb stunt gameplay by Game Dice.</p><div class="tags"><span>Unity</span><span>Racing</span><span>3D</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.GameDiceStudio.OffroadCargoPickup" data-destination="Google Play" data-game="Monster Truck" aria-label="Open Monster Truck on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-arrows" aria-hidden="true"><span class="cover-index">SK / 09</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Puzzle</span><span class="cover-caption">2D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Puzzle</span></p><h4>ArrowDom Puzzle</h4><p>2D hyper casual arrow puzzle. clear paths, escape the dome, and solve increasingly tricky levels with simple one touch controls.</p><div class="tags"><span>Unity</span><span>2D</span><span>Hyper Casual</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.gd.arrowdome.go.arrowout.escape" data-destination="Google Play" data-game="ArrowDom Puzzle" aria-label="Open ArrowDom Puzzle on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">SK / 10</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Driving Simulation</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Driving Simulation</span></p><h4>Off Road 4x4 Driving Simulator</h4><p>3D off road pickup truck simulator with rugged terrain, realistic driving physics, and challenging outdoor tracks by Game Dice.</p><div class="tags"><span>Unity</span><span>3D</span><span>Simulator</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.GameDice.OffRoadRussianPickupTruck3D" data-destination="Google Play" data-game="Off Road 4x4 Driving Simulator" aria-label="Open Off Road 4x4 Driving Simulator on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">SK / 11</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Bus Simulation</span><span class="cover-caption">3D / Android</span></div><div class="game-body"><p class="eyebrow">Android <span>/ Bus Simulation</span></p><h4>Coach Simulator</h4><p>3D coach bus driving simulator. navigate roads, master bus controls, and enjoy realistic vehicle handling on Android.</p><div class="tags"><span>Unity</span><span>3D</span><span>Simulator</span></div><button type="button" class="play-link game-launch" data-url="https://play.google.com/store/apps/details?id=com.gamedice.coach.bus.driving.simulator" data-destination="Google Play" data-game="Coach Simulator" aria-label="Open Coach Simulator on Google Play">View game <span aria-hidden="true">↗</span></button></div></article>
             </div>
           </section>
-          <div class="other-platforms grid gap-6 md:grid-cols-2">
-            <section
-              id="webgl"
-              class="platform-placeholder"
-              aria-labelledby="webgl-title"
-            >
-              <p class="eyebrow">PLATFORM / 02</p>
-              <h3 id="webgl-title">
-                WebGL games <span aria-hidden="true">↗</span>
-              </h3>
-              <p>
-                Browser games, built in Unity. Work includes titles published on
-                GamePix.
-              </p>
-              <div class="coming-note">
-                Individual project showcases to be added.
-              </div>
-            </section>
-            <section
-              id="pc"
+          <section id="webgl" class="platform-section" aria-labelledby="webgl-title"><div class="platform-heading"><h3 id="webgl-title">WebGL games<span>10 games</span></h3></div><div class="game-grid grid gap-6 md:grid-cols-2 lg:grid-cols-3"><article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">SK / 01</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Beauty</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Beauty</span></p><h4>Glossy Nails</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/glossy-nails/" data-destination="Pop Games" data-game="Glossy Nails" aria-label="Open Glossy Nails on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-orbit" aria-hidden="true"><span class="cover-index">SK / 02</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Arcade</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Arcade</span></p><h4>Jumpy Rabbit</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/jumpy-rabbit/" data-destination="Pop Games" data-game="Jumpy Rabbit" aria-label="Open Jumpy Rabbit on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-scope" aria-hidden="true"><span class="cover-index">SK / 03</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Defense</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Defense</span></p><h4>Clicky Defense</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/clicky-defense/" data-destination="Pop Games" data-game="Clicky Defense" aria-label="Open Clicky Defense on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-orbit" aria-hidden="true"><span class="cover-index">SK / 04</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Arcade</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Arcade</span></p><h4>Boom Blast</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/boom-blast/" data-destination="Pop Games" data-game="Boom Blast" aria-label="Open Boom Blast on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">SK / 05</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Casual</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Casual</span></p><h4>Mine Shine</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/mine-shine/" data-destination="Pop Games" data-game="Mine Shine" aria-label="Open Mine Shine on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">SK / 06</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Parking Puzzle</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Parking Puzzle</span></p><h4>Parking Jam 3D</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/parking-jam-3d-car-parking-jam/" data-destination="Pop Games" data-game="Parking Jam 3D" aria-label="Open Parking Jam 3D on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">SK / 07</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Match 3 Puzzle</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Match 3 Puzzle</span></p><h4>Ocean Swap</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/ocean-swap/" data-destination="Pop Games" data-game="Ocean Swap" aria-label="Open Ocean Swap on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-tiles" aria-hidden="true"><span class="cover-index">SK / 08</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Building</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Building</span></p><h4>Pick and Build</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/pick-and-build/" data-destination="Pop Games" data-game="Pick and Build" aria-label="Open Pick and Build on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-track" aria-hidden="true"><span class="cover-index">SK / 09</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Traffic Puzzle</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Traffic Puzzle</span></p><h4>Drive Out: Traffic Jam</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/drive-out-traffic-jam/" data-destination="Pop Games" data-game="Drive Out: Traffic Jam" aria-label="Open Drive Out: Traffic Jam on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article>
+<article class="game-card"><div class="game-cover motif-combat" aria-hidden="true"><span class="cover-index">SK / 10</span><div class="cover-art"><i></i><i></i><i></i><i></i><i></i></div><span class="cover-word">Sports</span><span class="cover-caption">PLAY ONLINE / WebGL</span></div><div class="game-body"><p class="eyebrow">WebGL <span>/ Sports</span></p><h4>Air Hockey Club</h4><div class="tags"><span>WebGL</span><span>Browser</span></div><button type="button" class="play-link game-launch" data-url="https://pop.games/games/air-hockey-club/" data-destination="Pop Games" data-game="Air Hockey Club" aria-label="Open Air Hockey Club on Pop Games">View game <span aria-hidden="true">↗</span></button></div></article></div></section><div class="other-platforms"><section id="pc"
               class="platform-placeholder"
               aria-labelledby="pc-title"
             >
               <p class="eyebrow">PLATFORM / 03</p>
               <h3 id="pc-title">PC games <span aria-hidden="true">↗</span></h3>
-              <p>A dedicated home for desktop game projects.</p>
+
               <div class="coming-note">No PC projects showcased yet.</div>
             </section>
           </div>
@@ -173,13 +143,13 @@
         </div>
         <div class="about-grid grid gap-10 md:grid-cols-2">
           <p class="about-intro">
-            I’m Abdul Ahad.<br />A Unity developer who enjoys<br />making the
+            I’m Skipper.<br />A Unity developer who enjoys<br />making the
             details click.
           </p>
           <div>
             <p>
               I have 2 years of professional experience building mobile and
-              WebGL games, from hyper-casual puzzles to fighting and simulation
+              WebGL games, from hyper casual puzzles to fighting and simulation
               titles.
             </p>
             <p>
@@ -187,10 +157,23 @@
               custom Unity editor tools that make production easier for the rest
               of the team.
             </p>
-            <div class="skill-list flex flex-wrap gap-2">
-              <span>Unity</span><span>C#</span><span>WebGL</span
-              ><span>Android</span><span>Editor tools</span><span>Git</span
-              ><span>Firebase</span><span>Game analytics</span><span>UFE</span>
+            <div class="skill-groups" aria-label="Skills and expertise">
+              <section class="skill-group" aria-labelledby="skills-development">
+                <h3 id="skills-development">Game Development</h3>
+                <ul class="skill-list" role="list"><li>Unity</li><li>C#</li><li>Android</li><li>WebGL</li><li>Unity Editor Tools</li></ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skills-optimization">
+                <h3 id="skills-optimization">Performance &amp; Optimization</h3>
+                <ul class="skill-list" role="list"><li>Memory Optimization</li><li>Storage Optimization</li></ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skills-analytics">
+                <h3 id="skills-analytics">Analytics &amp; Experimentation</h3>
+                <ul class="skill-list" role="list"><li>Firebase Analytics</li><li>Firebase Event Tracking</li><li>Firebase A/B Testing</li><li>Game Analytics</li></ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skills-collaboration">
+                <h3 id="skills-collaboration">Collaboration &amp; Leadership</h3>
+                <ul class="skill-list" role="list"><li>Git</li><li>GitHub</li><li>Team Management</li></ul>
+              </section>
             </div>
           </div>
         </div>
@@ -210,7 +193,7 @@
               <p class="role">Unity Game Developer</p>
             </div>
             <p>
-              Hyper-casual mobile games for Android and iOS. Custom Unity editor
+              Hyper casual mobile games for Android and iOS. Custom Unity editor
               tools for level design, asset workflows, and team productivity.
             </p>
             <span class="experience-type">MOBILE / TOOLS</span>
@@ -235,7 +218,7 @@
               <p class="role">Game Development Intern</p>
             </div>
             <p>
-              Hands-on Unity development, feature implementation, debugging, and
+              Hands on Unity development, feature implementation, debugging, and
               studio production pipelines alongside senior developers.
             </p>
             <span class="experience-type">UNITY / DEVELOPMENT</span>
@@ -325,10 +308,10 @@
     </main>
     <footer class="shell flex flex-wrap items-center justify-between gap-5">
       <a class="wordmark" href="#home" aria-label="Back to top"
-        >AA<span>✳</span></a
+        >S<span>✳</span></a
       >
-      <p>© <span id="year">2026</span> Abdul Ahad</p>
+      <p>© <span id="year">2026</span> Skipper</p>
       <a class="text-link" href="#home">Back to top ↑</a>
     </footer>
-  </body>
+  <dialog id="leave-dialog" aria-labelledby="leave-title" aria-describedby="leave-description"><div class="leave-dialog-inner"><p class="eyebrow">EXTERNAL GAME</p><h2 id="leave-title">Leave this page?</h2><p id="leave-description">You’re about to leave this portfolio and be directed to <strong id="leave-platform"></strong> in a new tab.</p><p id="leave-game"></p><div class="leave-actions"><button type="button" id="leave-cancel">Stay here</button><a id="leave-continue" target="_blank" rel="noopener noreferrer">Continue <span aria-hidden="true">↗</span></a></div></div></dialog></body>
 </html>
