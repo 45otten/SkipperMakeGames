@@ -46,7 +46,7 @@ Asset URLs are relative, so both a repository subpath and a root/custom-domain d
 
 ## Activate the Gmail contact form
 
-The frontend intentionally starts disabled. No message is reported as sent until Gmail accepts it. These steps require access to your Cloudflare and Google accounts and have not been completed automatically.
+The contact inbox is `skipperprojects153@gmail.com`, configured as `GMAIL_ADDRESS` in `worker/wrangler.jsonc`. Authorize this same Gmail account for the OAuth credentials below. If an existing deployment has a `GMAIL_ADDRESS` secret, remove that old secret before deploying the new variable. The frontend intentionally starts disabled. No message is reported as sent until Gmail accepts it. These steps require access to your Cloudflare and Google accounts and have not been completed automatically.
 
 1. Create a Cloudflare Turnstile widget for your actual portfolio hostname. Keep the public site key and the private secret key separate.
 2. Set `ALLOWED_ORIGIN` and `TURNSTILE_HOSTNAME` in `worker/wrangler.jsonc` to the real deployment origin and hostname. The existing `45otten.github.io` values are inferred from the old portfolio's GitHub profile and must be confirmed. An origin contains only scheme and hostname, not a repository path or trailing slash.
@@ -62,7 +62,6 @@ The frontend intentionally starts disabled. No message is reported as sent until
    - `GOOGLE_CLIENT_ID`
    - `GOOGLE_CLIENT_SECRET`
    - `GOOGLE_REFRESH_TOKEN`
-   - `GMAIL_ADDRESS`: the Gmail account you authorized; messages are sent from and to this fixed address.
    - `RATE_LIMIT_SECRET`: a random secret of at least 32 bytes, used to HMAC IP addresses and sender identifiers.
 
 5. Deploy the Worker using `npm run deploy:worker`. If Wrangler asks to create the named Worker when setting its first secret, allow it; the deploy command uploads the code and Durable Object migration.

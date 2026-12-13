@@ -1272,3 +1272,42 @@ label,.experience-list .role,footer p,footer .text-link { font-size:12px; }
 .leave-actions > * { flex:1; display:inline-flex; align-items:center; justify-content:center; gap:12px; padding:12px; border:1px solid #795065; border-radius:7px; font:600 13px/1.5 "Manrope",sans-serif; background:#302131; }
 #leave-continue { background:var(--amber); color:var(--cherry); border-color:var(--amber); }
 @media(max-width:400px) { .leave-dialog-inner { padding:24px; } }
+
+/* One local controller-and-code mark, sized consistently in each placement. */
+.game-dev-icon { display:block; width:64px; height:48px; object-fit:contain; flex-shrink:0; }
+.wordmark { display:inline-flex; align-items:center; }
+.wordmark > span { display:inline-flex; align-items:center; margin-left:10px; }
+.wordmark .game-dev-icon { width:30px; height:24px; }
+.asterisk { display:inline-flex; align-items:center; flex-shrink:0; }
+.asterisk .game-dev-icon { width:64px; height:48px; }
+.art-star { display:inline-flex; align-items:center; }
+.art-star .game-dev-icon { width:44px; height:33px; }
+.about-symbol .game-dev-icon { width:112px; height:84px; }
+.scene-badge > span { display:inline-flex; align-items:center; }
+.scene-badge .game-dev-icon { width:28px; height:21px; }
+@media(max-width:640px) { .asterisk .game-dev-icon { width:44px; height:33px; } .wordmark .game-dev-icon { width:26px; height:20px; } }
+
+/* Standalone brand mark with its own breathing room and consistent alignment. */
+.site-header nav { min-height:108px; padding-block:12px; }
+.wordmark { display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto; line-height:1; letter-spacing:0; padding:4px; }
+.site-header .wordmark .game-dev-icon { width:88px; height:66px; }
+.site-header .wordmark { margin-left:-4px; }
+.hero-bottom { display:grid; grid-template-columns:76px minmax(0,1fr); align-items:start; gap:28px; }
+.hero-bottom .asterisk { display:flex; align-items:center; justify-content:center; width:76px; height:60px; margin-top:3px; }
+.hero-bottom .asterisk .game-dev-icon { width:72px; height:54px; }
+.hero-bottom p { margin-bottom:26px; }
+.about-symbol { padding:12px 0 12px 28px; line-height:1; }
+footer .wordmark .game-dev-icon { width:64px; height:48px; }
+@media(max-width:640px) {
+ .site-header nav { min-height:88px; padding-block:8px; }
+ .site-header .wordmark .game-dev-icon { width:72px; height:54px; }
+ .nav-links { top:88px; }
+ .hero-bottom { grid-template-columns:52px minmax(0,1fr); gap:18px; }
+ .hero-bottom .asterisk { width:52px; height:44px; margin-top:2px; }
+ .hero-bottom .asterisk .game-dev-icon { width:52px; height:39px; }
+ .hero-bottom .desktop-break { display:none; }
+ .hero-bottom .text-link { padding:12px 14px; gap:16px; }
+}
+.contact-email { display:flex; align-items:center; gap:12px; width:fit-content; max-width:100%; color:var(--amber); font:600 14px/1.6 "Manrope",sans-serif; overflow-wrap:anywhere; padding:8px 0; border-bottom:1px solid #805168; }
+.contact-email:hover { color:var(--powder); }
+.contact-email span { flex-shrink:0; }

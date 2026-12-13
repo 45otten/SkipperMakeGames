@@ -32,6 +32,10 @@ const motion = matchMedia("(prefers-reduced-motion: reduce)");
 const pointer = matchMedia("(pointer: fine)");
 let points = [];
 let frame = 0;
+let lastPixel = null;
+let pixelIndex = 0;
+const pixelPalette = ["#f4cb83", "#e9ad55", "#bb793f", "#a04b68", "#d083a0", "#78529f", "#b393d4"];
+const pixelLifetime = 560;
 function resize() {
   const dpr = Math.min(devicePixelRatio || 1, 2);
   canvas.width = innerWidth * dpr;
@@ -41,18 +45,23 @@ function resize() {
 function draw(now) {
   frame = 0;
   context.clearRect(0, 0, innerWidth, innerHeight);
-  points = points.filter((point) => now - point.time < 330);
+  points = points.filter((point) => now - point.time < pixelLifetime);
   for (const point of points) {
-    const fade = 1 - (now - point.time) / 330;
-    context.beginPath();
-    context.fillStyle = `rgba(255,191,63,${fade * 0.65})`;
-    context.arc(point.x, point.y, Math.max(0.1, fade * 3.5), 0, Math.PI * 2);
-    context.fill();
+    const age = (now - point.time) / pixelLifetime;
+    const size = age < .45 ? point.size : age < .78 ? 4 : 2;
+    context.globalAlpha = (1 - age) * .8;
+    context.fillStyle = point.color;
+    // Integer grid positions and stepped shrinking give a crisp pixel-art finish.
+    const x = Math.round((point.x + point.driftX * age) / 2) * 2;
+    const y = Math.round((point.y + point.driftY * age) / 2) * 2;
+    context.fillRect(x - size / 2, y - size / 2, size, size);
   }
+  context.globalAlpha = 1;
   if (points.length) frame = requestAnimationFrame(draw);
 }
 function stopTrail() {
   points = [];
+  lastPixel = null;
   cancelAnimationFrame(frame);
   frame = 0;
   context?.clearRect(0, 0, innerWidth, innerHeight);
@@ -74,12 +83,27 @@ window.addEventListener(
       document.hidden
     )
       return;
-    points.push({
-      x: event.clientX,
-      y: event.clientY,
-      time: performance.now(),
-    });
-    if (points.length > 40) points.shift();
+    const now = performance.now();
+    const current = { x: event.clientX, y: event.clientY, time: now };
+    const previous = lastPixel && now - lastPixel.time < 100 ? lastPixel : current;
+    const distance = Math.hypot(current.x - previous.x, current.y - previous.y);
+    if (lastPixel && previous !== current && distance < 7) return;
+    const steps = Math.min(12, Math.max(1, Math.floor(distance / 7)));
+    for (let i = 1; i <= steps; i++) {
+      const fraction = i / steps;
+      const index = pixelIndex++;
+      points.push({
+        x: previous.x + (current.x - previous.x) * fraction,
+        y: previous.y + (current.y - previous.y) * fraction,
+        time: now,
+        size: index % 3 === 0 ? 8 : 6,
+        color: pixelPalette[index % pixelPalette.length],
+        driftX: index % 2 === 0 ? -5 : 5,
+        driftY: 6 + index % 4 * 2,
+      });
+    }
+    lastPixel = current;
+    if (points.length > 90) points.splice(0, points.length - 90);
     if (!frame) frame = requestAnimationFrame(draw);
   },
   { passive: true },
